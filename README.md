@@ -1,13 +1,23 @@
-markdown
-* Learn3D
+# LEARN3D
 
-An AI-powered personalised learning platform that automatically creates study material and teaches difficult concepts through interactive animations.
+An AI-powered learning platform for B.Tech
+Computer Science students that generates
+structured study material and quizzes with
+simple visual explanations.
+
+## Core Features
+- AI-generated study notes
+- Simple concept explanations
+- Prebuilt visual learning resources
+- AI-generated quizzes
 
 ## Tech Stack
--**Frontend: React.js**
--**Styling: Tailwind CSS**
--**Backend: Node.js + Express.js**
--**Database: MongoDB**
--**Authentication: Firebase Authentication**
--**Deployment: Vercel (frontend) + Render (backend)**
+- React.js
+- Tailwind CSS
+- Node.js + Express.js
+- MongoDB
+- Firebase Authentication
+- Google Gemini API
 
+## Setup
+Coming soon.
